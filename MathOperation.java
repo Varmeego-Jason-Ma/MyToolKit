@@ -7,7 +7,7 @@ class MathOperation {
         System.out.println("This is math operation.");
     }
 
-    public static int stupidMax(List<Integer> integers) throws InterruptedException {
+    public static int specialMax(List<Integer> integers) throws InterruptedException {
         Thread.sleep(10000);
         return integers.stream()
                 .max(Comparator.comparingInt(Integer::intValue))
